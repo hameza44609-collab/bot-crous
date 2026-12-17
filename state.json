@@ -1,8 +1,8 @@
 {
-  "consecutive_failures": 20,
-  "failure_alert_sent": true,
+  "consecutive_failures": 0,
+  "failure_alert_sent": false,
   "initialized": true,
-  "last_heartbeat": "2026-12-16T18:13:56.140502+00:00",
+  "last_heartbeat": "2026-12-17T11:57:03.608995+00:00",
   "legacy_chat_ids_migrated": true,
   "listings": {},
   "subscribers_encrypted": "gAAAAABqyC2Hhaf-7GwgmroLS11lTFoM-mktuhejcOPhory6EAmp_dHnKOoY4la8TxRBvK0uteeY_X-kieh5MQRIjMrPtDIuWg==",
